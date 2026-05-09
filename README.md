@@ -72,7 +72,7 @@ Dialog konfirmasi muncul sebelum proses penghapusan dijalankan untuk mencegah pe
 
 | Komponen | Keterangan |
 |---|---|
-| Python 3.x | Bahasa pemrograman utama |
+| Python 3.13.2 | Bahasa pemrograman utama |
 | Tkinter / ttk | GUI framework dan komponen tabel (Treeview) |
 | requests | HTTP client untuk komunikasi dengan REST API |
 | threading | Menjalankan request API di background agar UI tetap responsif |
